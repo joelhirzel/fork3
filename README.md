@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **This is fork3, an unofficial personal fork based on the T3 Code source code.** It is used to try out new features and is not affiliated with, endorsed by, or maintained by T3 Tools, Inc. For the official project, go to [pingdotgg/t3code](https://github.com/pingdotgg/t3code). Everything below is the original README.
+
 <p align="center">
   <a href="https://t3.codes">
     <img src="./assets/prod/t3-black-web-icon-192x192.png" width="80" height="80" alt="T3 Code logo" />
